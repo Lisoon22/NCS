@@ -1,0 +1,6 @@
+{
+  "pie": true,
+  "nx": true,
+  "relro": "full",
+  "canary": true
+}
