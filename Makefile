@@ -33,5 +33,3 @@ test: functional gate regressions
 
 clean:
 	$(RM) -r build
-
-build/linecount: RELRO_FLAGS = -Wl,-z,relro,-z,lazy
